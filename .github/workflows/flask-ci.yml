@@ -1,0 +1,38 @@
+name: Flask CI
+
+on:
+  push:
+    branches: [ "main" ]
+    paths:
+      - "01-flask-cicd-docker/**"
+      - ".github/workflows/flask-ci.yml"
+  pull_request:
+    branches: [ "main" ]
+    paths:
+      - "01-flask-cicd-docker/**"
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 01-flask-cicd-docker
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: 01-flask-cicd-docker/requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run tests
+        run: pytest -q
+
+      - name: Build the Docker image
+        run: docker build -t flask-lab:${{ github.sha }} .
