@@ -49,8 +49,3 @@ curl http://localhost:5000/health
 
 - These are learning projects. They are not claims of production experience.
 - The Terraform and Kubernetes files follow the official documentation and should be checked with `terraform validate` / `terraform plan` and `kubectl apply --dry-run=client` in your own environment before you rely on them.
-- Screenshots are added only from real runs.
-
-## Screenshots
-
-> Add real screenshots from your own runs in each project folder.
