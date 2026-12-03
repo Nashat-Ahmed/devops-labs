@@ -92,8 +92,6 @@ docker compose down
 
 ## Screenshots
 
-> Add real screenshots here. Suggested: `curl` output from `/health`, the green workflow run in the Actions tab, and `docker compose ps`.
->
-> **Placeholder:** GitHub Actions run
->
-> **Placeholder:** `curl` and `docker compose ps` output
+Output of a test run of this project (Flask app run locally with `python app.py`, then `curl` and `pytest`). This is a local test run, not a deployment.
+
+![curl and pytest output from a test run](2-flask-run.png)
