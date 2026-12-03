@@ -95,11 +95,3 @@ kubectl delete -f deployment.yaml -f service.yaml
 | `helm install` times out | Slow image pulls on first install | Wait and run `kubectl get pods -n monitoring`, or rerun with `--timeout 10m` |
 | Grafana login fails | Wrong password | Read it again from the secret with the command above |
 | `port-forward` drops | The pod restarted | Run the command again |
-
-## Screenshots
-
-> Add real screenshots here. Suggested: `kubectl get pods,svc`, the Grafana cluster dashboard, and the `/health` response.
->
-> **Placeholder:** `kubectl get pods` output
->
-> **Placeholder:** Grafana dashboard
