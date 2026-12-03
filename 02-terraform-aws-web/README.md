@@ -71,11 +71,3 @@ Cost note: a `t3.micro` instance can cost money outside the AWS free tier. Run `
 | `Error acquiring the state lock` | A previous run was interrupted | Make sure no other run is active, then `terraform force-unlock <id>` |
 
 State files can contain sensitive data. Never commit `terraform.tfstate` or `.tfvars` files to Git.
-
-## Screenshots
-
-> Add real screenshots here. Suggested: `terraform plan` output, `terraform apply` result, the web page in the browser, and the instance in the AWS console.
->
-> **Placeholder:** `terraform apply` output
->
-> **Placeholder:** web page served by Nginx
